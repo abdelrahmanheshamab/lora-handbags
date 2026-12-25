@@ -1,0 +1,93 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+  background: #faf7f4;
+  color: #2b2622;
+  line-height: 1.8;
+}
+
+.wrap { max-width: 1000px; margin: 0 auto; padding: 0 16px; }
+a { color: inherit; text-decoration: none; }
+
+/* الهيدر */
+.top { background: #fff; border-bottom: 1px solid #eee; position: sticky; top: 0; z-index: 10; }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+.logo { font-size: 26px; font-weight: 700; letter-spacing: 2px; }
+nav a { margin-right: 18px; font-size: 15px; color: #5a524c; }
+nav a:hover { color: #000; }
+
+/* أول الصفحة */
+.hero { padding: 56px 0; text-align: center; }
+.hero h1 { font-size: 30px; margin: 0 0 10px; }
+.hero p { margin: 0 auto 22px; max-width: 520px; color: #6a625c; }
+
+.btn {
+  display: inline-block;
+  background: #2b2622;
+  color: #fff;
+  padding: 12px 26px;
+  border-radius: 30px;
+  border: 0;
+  font-family: inherit;
+  font-size: 16px;
+  cursor: pointer;
+}
+.btn:hover { background: #000; }
+
+/* المنتجات */
+h2 { font-size: 24px; margin: 40px 0 20px; }
+.products { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px; }
+.card { background: #fff; border: 1px solid #eee; border-radius: 14px; padding: 16px; text-align: center; }
+.pic { background: #f3eee9; border-radius: 10px; padding: 10px; }
+.bag { width: 100%; max-width: 150px; height: auto; display: block; margin: 0 auto; }
+.bag .body { fill: var(--c, #222222); }
+.bag .flap { fill: var(--c, #222222); opacity: 0.75; }
+.bag .handle { stroke: var(--c, #222222); fill: none; stroke-width: 5; stroke-linecap: round; }
+.card h3 { font-size: 17px; margin: 12px 0 6px; }
+.card .desc { font-size: 13px; color: #7a726c; margin: 0 0 8px; min-height: 46px; }
+.card .price { font-weight: 700; margin: 0 0 10px; }
+.colors { display: flex; gap: 8px; justify-content: center; margin-bottom: 12px; }
+.color {
+  width: 22px; height: 22px; border-radius: 50%;
+  background: var(--c); border: 2px solid #fff;
+  box-shadow: 0 0 0 1px #ddd; cursor: pointer; padding: 0;
+}
+.color.is-on { box-shadow: 0 0 0 2px #2b2622; }
+.add {
+  width: 100%; padding: 10px; border-radius: 8px;
+  border: 1px solid #2b2622; background: #fff;
+  font-family: inherit; font-size: 15px; cursor: pointer;
+}
+.add:hover { background: #2b2622; color: #fff; }
+
+/* السلة */
+#cart { padding-bottom: 40px; }
+#empty { color: #8a827c; }
+#cart-list { list-style: none; padding: 0; margin: 0 0 12px; }
+#cart-list li {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 10px; background: #fff; border: 1px solid #eee;
+  border-radius: 10px; padding: 10px 14px; margin-bottom: 8px;
+  font-size: 15px;
+}
+#cart-list .del {
+  border: 0; background: #f3eee9; color: #8f2b2b;
+  border-radius: 6px; padding: 4px 10px; cursor: pointer; font-family: inherit;
+}
+.total { font-size: 18px; }
+
+.order { background: #fff; border: 1px solid #eee; border-radius: 14px; padding: 20px; max-width: 460px; }
+.order h3 { margin: 0 0 14px; font-size: 18px; }
+.order label { display: block; margin-bottom: 12px; font-size: 14px; color: #5a524c; }
+.order input, .order textarea {
+  width: 100%; margin-top: 4px; padding: 10px;
+  border: 1px solid #ddd; border-radius: 8px;
+  font-family: inherit; font-size: 15px;
+}
+.order .note { font-size: 12px; color: #8a827c; margin: 10px 0 0; }
+
+footer { background: #2b2622; color: #f3eee9; padding: 28px 0; text-align: center; font-size: 14px; }
+footer p { margin: 4px 0; }
+footer .demo { color: #b9b0a8; font-size: 12px; }
